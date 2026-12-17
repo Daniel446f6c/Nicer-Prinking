@@ -1,0 +1,56 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg_grad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d1229" />
+      <stop offset="100%" stop-color="#0e0a14" />
+    </linearGradient>
+    <linearGradient id="neon_grad" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2e93" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ffb75e" />
+    </linearGradient>
+    <linearGradient id="gold_grad" x1="200" y1="80" x2="340" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe29a" />
+      <stop offset="100%" stop-color="#ff6b9d" />
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Squircle background -->
+  <rect width="512" height="512" rx="120" fill="url(#bg_grad)" />
+  <rect x="6" y="6" width="500" height="500" rx="114" stroke="url(#neon_grad)" stroke-opacity="0.22" stroke-width="4" />
+
+  <!-- Ambient radial highlight -->
+  <circle cx="256" cy="240" r="150" fill="#ff2e93" fill-opacity="0.08" />
+
+  <!-- Stylized clinking party glasses -->
+  <g filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left glass (tilted right) -->
+    <g transform="rotate(-14 210 280)">
+      <path d="M138 152H262L214 248H186L138 152Z" fill="url(#neon_grad)" fill-opacity="0.16" stroke="url(#neon_grad)" stroke-width="14" />
+      <path d="M156 184H244" stroke="#ff2e93" stroke-width="8" stroke-opacity="0.7" />
+      <path d="M200 248V358" stroke="url(#neon_grad)" stroke-width="14" />
+      <path d="M162 358H238" stroke="url(#neon_grad)" stroke-width="14" />
+    </g>
+
+    <!-- Right glass (tilted left) -->
+    <g transform="rotate(14 302 280)">
+      <path d="M250 152H374L326 248H298L250 152Z" fill="url(#gold_grad)" fill-opacity="0.16" stroke="url(#gold_grad)" stroke-width="14" />
+      <path d="M268 184H356" stroke="#ffb75e" stroke-width="8" stroke-opacity="0.75" />
+      <path d="M312 248V358" stroke="url(#gold_grad)" stroke-width="14" />
+      <path d="M274 358H350" stroke="url(#gold_grad)" stroke-width="14" />
+    </g>
+
+    <!-- Clink spark burst -->
+    <path d="M256 96V122" stroke="#ffe29a" stroke-width="10" />
+    <path d="M222 108L236 128" stroke="#ff2e93" stroke-width="10" />
+    <path d="M290 108L276 128" stroke="#ffb75e" stroke-width="10" />
+    <circle cx="256" cy="144" r="7" fill="#ffffff" />
+  </g>
+</svg>
